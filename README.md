@@ -13,6 +13,13 @@ An experimental project exploring a dark, modular overlay design with warm orang
 
 </div>
 
+## About
+
+This repository is a personal, experimental UI project. Some features may be incomplete or not work as expected; the screenshots show design previews and are not a guarantee of current functionality.
+
+This project is unofficial and is not affiliated with, endorsed by, or supported by Roblox. Use software only in ways that comply with the platform's rules.
+
+
 ## Preview
 
 ### Main interface
@@ -27,11 +34,6 @@ An experimental project exploring a dark, modular overlay design with warm orang
 
 ![Theme selection preview](glyl0vue4o.png)
 
-## About
-
-This repository is a personal, experimental UI project. Some features may be incomplete or not work as expected; the screenshots show design previews and are not a guarantee of current functionality.
-
-This project is unofficial and is not affiliated with, endorsed by, or supported by Roblox. Use software only in ways that comply with the platform's rules.
 
 ---
 
