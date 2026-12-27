@@ -24,6 +24,7 @@ This project is unofficial and is not affiliated with, endorsed by, or supported
 ## Milestone
 
 > **If this repository reaches 100 clones, I’ll update the project and add more previews.**
+> **At 25 Stars i'll leak the latest version **
 
 ## Preview
 
