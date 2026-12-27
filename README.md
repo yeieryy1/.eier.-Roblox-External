@@ -2,23 +2,28 @@
 
 # .eier
 
-### A custom interface concept for Roblox
+## Roblox External Cheat
 
-An experimental project exploring a dark, modular overlay design with warm orange accents.
+**An external cheat for Roblox — experimental, unofficial, and currently in development.**
+
+A custom, dark interface with modular controls and warm orange accents.
 
 <br />
 
 ![Project status: Work in progress](https://img.shields.io/badge/status-work%20in%20progress-orange)
-![Project type: Unofficial concept](https://img.shields.io/badge/project-unofficial-lightgrey)
+![Project type: External Roblox cheat](https://img.shields.io/badge/project-external%20cheat-red)
 
 </div>
 
 ## About
 
-This repository is a personal, experimental UI project. Some features may be incomplete or not work as expected; the screenshots show design previews and are not a guarantee of current functionality.
+This repository contains an experimental **Roblox external cheat**. It is a personal development project exploring overlay and interface design, and features may be incomplete or stop working as Roblox updates.
 
-This project is unofficial and is not affiliated with, endorsed by, or supported by Roblox. Use software only in ways that comply with the platform's rules.
+This project is unofficial and is not affiliated with, endorsed by, or supported by Roblox. Use of external cheats may violate Roblox rules and lead to account penalties. Use this project only in an environment where you are authorized to test it.
 
+## Milestone
+
+> **If this repository reaches 100 clones, I’ll update the project and add more previews.**
 
 ## Preview
 
@@ -33,7 +38,6 @@ This project is unofficial and is not affiliated with, endorsed by, or supported
 ### Theme selection
 
 ![Theme selection preview](glyl0vue4o.png)
-
 
 ---
 
