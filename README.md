@@ -23,9 +23,7 @@ This project is unofficial and is not affiliated with, endorsed by, or supported
 
 ## Milestone
 
-> **If this repository reaches 100 clones, I’ll update the project and add more previews.**
-
-> **  At 25 Stars i'll leak the latest version i own. **
+> **At 1,000 views, I’ll update the project and release previews of the next version.**
 
 ## Preview
 
@@ -40,6 +38,26 @@ This project is unofficial and is not affiliated with, endorsed by, or supported
 ### Theme selection
 
 ![Theme selection preview](glyl0vue4o.png)
+
+## Next version previews
+
+Previews of the next version, unlocked at the 1,000-view milestone.
+
+### Movement and exploits
+
+![Next version movement and exploits preview](0nx61fxiza.png)
+
+### Players
+
+![Next version player panel preview](368negki7j.png)
+
+### Aimbot
+
+![Next version aimbot preview](fvdan8guxu.png)
+
+### In-game overlay
+
+![Next version in-game overlay preview](okwj64s99d.png)
 
 ---
 
